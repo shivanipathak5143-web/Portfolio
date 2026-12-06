@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shivani Pathak | Software Developer</title>
-<meta name="description" content="Full-stack and backend developer building FastAPI, React and cloud-deployed systems.">
+<title>Shivani Pathak | Software Engineer</title>
+<meta name="description" content="Software engineering student building backend-driven systems with FastAPI, React and AWS, tested and shipped through CI/CD.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -31,27 +31,27 @@
 <header class="hero wrap" id="hero">
 <div class="meta"><span></span><span>©2026</span></div>
 <div class="hero-top">
-<h1><span class="hl"><span>Software</span></span><span class="hl"><span>Developer</span></span></h1>
+<h1><span class="hl"><span>Software</span></span><span class="hl"><span>Engineer</span></span></h1>
 </div>
 <div class="hero-row" id="about">
-<p class="rv">Hey! I’m Shivani, a third-year B.Tech Computer Science student in Pune. I build AI/ML and backend systems with Python, FastAPI and scikit-learn, from computer vision to LLM apps, then ship them with Docker, AWS and CI/CD. I’m looking for a software developer internship.</p>
+<p class="rv">Hey! I’m Shivani, a third-year B.Tech Computer Science student in Pune. I design, test and ship backend-driven systems end to end, from FastAPI services to containerized AWS deployments with CI/CD. I’m looking for a software engineering internship.</p>
 <div class="rv" style="justify-self:end"><a class="btn" href="#contact" data-go>Get in touch <span class="ar">↗</span></a></div>
 </div>
 <div class="hero-art">
 <canvas id="net" aria-hidden="true"></canvas>
 <a class="badge" href="#work" data-go aria-label="See my work">
-<svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ" textLength="486" lengthAdjust="spacing">AI/ML • BACKEND • PYTHON • CLOUD • DEPLOY • </textPath></text></svg>
+<svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ" textLength="486" lengthAdjust="spacing">BACKEND • FASTAPI • AWS • CI/CD • PYTHON • </textPath></text></svg>
 <span class="bc" aria-hidden="true">↗</span>
 </a>
 </div>
 </header>
 
 <section class="say wrap" id="say">
-<p class="say-t" id="sayT">I build machine learning and backend systems that go from raw data to a live deployment, with computer vision, scikit-learn pipelines, LLM integration and MLflow tracking behind them.</p>
+<p class="say-t" id="sayT">I build backend-driven systems that go from an idea to a live deployment, with automated tests, Docker containers and CI/CD behind every release.</p>
 <div class="facts">
 <div class="fc rv"><span>Based in</span><b>Pune, India</b></div>
 <div class="fc rv"><span>Studying</span><b>B.Tech Computer Science, AISSMS IOIT</b></div>
-<div class="fc rv"><span>Focus</span><b>AIML and backend</b></div>
+<div class="fc rv"><span>Focus</span><b>Backend and full-stack</b></div>
 <div class="fc rv"><span>Certified</span><b>AI Fundamentals, IBM SkillsBuild</b></div>
 </div>
 </section>
@@ -83,38 +83,47 @@
 <div class="pj">
 
 <article class="pj-i rv">
-<span class="n">01</span><h3>CodeFlow</h3><span class="go-a" aria-hidden="true">↗</span>
-<p class="d">Turns any public GitHub repository into an interactive architecture map with a reading order and file notes. Parses Python and JS/TS, builds the import graph with NetworkX and ranks files with PageRank. Deployed through GitHub Actions, ECR and EC2 with no stored keys.</p>
+<span class="n">01</span>
+<div class="pi"><h3>CodeFlow</h3>
+<p class="d">A code intelligence platform that turns any public GitHub repository into an interactive architecture map, reading order and per-file notes. Static analysis feeds an import graph ranked with PageRank, served by a rate-limited FastAPI API and deployed to AWS through GitHub Actions with no stored keys.</p>
 <div class="tech"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>NetworkX</span></div>
-<div class="links"><a href="http://13.127.157.204" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shivanipathak5143-web/CodeFlow" target="_blank" rel="noopener">Source code</a></div>
+<div class="links"><a href="http://13.127.157.204" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shivanipathak5143-web/CodeFlow" target="_blank" rel="noopener">Source code</a></div></div>
+<a class="thumb" href="http://13.127.157.204" target="_blank" rel="noopener" tabindex="-1" aria-label="Open CodeFlow"><img src="images/codeflow.jpg" alt="Screenshot of the CodeFlow overview page showing file, import and function counts and a recommended reading order" loading="lazy" width="1600" height="900"></a>
 </article>
 
 <article class="pj-i rv">
-<span class="n">02</span><h3>SmartMeasure</h3><span class="go-a" aria-hidden="true">↗</span>
-<p class="d">Estimates real-world object dimensions from a single photo by combining YOLOv8 segmentation, monocular depth and camera geometry. A marker-based precision mode reaches ±1-3 cm. Containerized with Docker and deployed on AWS.</p>
+<span class="n">02</span>
+<div class="pi"><h3>SmartMeasure</h3>
+<p class="d">Estimates real-world object dimensions from a single photo by fusing YOLOv8 segmentation, Depth Anything V2 depth and camera geometry. Three measurement modes return confidence ranges, with precision mode within 1-3 cm. Containerized with Docker and deployed on AWS.</p>
 <div class="tech"><span>YOLOv8</span><span>OpenCV</span><span>FastAPI</span><span>React</span><span>AWS</span></div>
-<div class="links"><a href="https://github.com/shivanipathak5143-web/Smart-Measure" target="_blank" rel="noopener">Source code</a></div>
+<div class="links"><a href="https://github.com/shivanipathak5143-web/Smart-Measure" target="_blank" rel="noopener">Source code</a></div></div>
+<a class="thumb" href="https://github.com/shivanipathak5143-web/Smart-Measure" target="_blank" rel="noopener" tabindex="-1" aria-label="Open SmartMeasure"><img src="images/smartmeasure.svg" alt="Illustration of an object with measured width and height lines" loading="lazy" width="1600" height="900"></a>
 </article>
 
 <article class="pj-i rv">
-<span class="n">03</span><h3>LeetTrack</h3><span class="go-a" aria-hidden="true">↗</span>
+<span class="n">03</span>
+<div class="pi"><h3>LeetTrack</h3>
 <p class="d">A DSA practice tracker with JWT authentication, problem logging, streak and heatmap analytics, and an AI mentor chat.</p>
 <div class="tech"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Groq API</span></div>
-<div class="links"><a href="http://56.228.2.41/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shivanipathak5143-web/LeetTrack" target="_blank" rel="noopener">Source code</a></div>
+<div class="links"><a href="http://56.228.2.41/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shivanipathak5143-web/LeetTrack" target="_blank" rel="noopener">Source code</a></div></div>
+<a class="thumb" href="http://56.228.2.41/" target="_blank" rel="noopener" tabindex="-1" aria-label="Open LeetTrack"><img src="images/leettrack.jpg" alt="Screenshot of the LeetTrack problem history page with difficulty filters" loading="lazy" width="1600" height="900"></a>
 </article>
 
 <article class="pj-i rv">
-<span class="n">04</span><h3>Phishing detection</h3><span class="go-a" aria-hidden="true">↗</span>
-<p class="d">An automated ML pipeline that validates data, trains and compares classifiers on 30 URL, SSL and domain features, then deploys the best model. Includes retraining and real-time prediction endpoints with MLflow experiment tracking.</p>
+<span class="n">04</span>
+<div class="pi"><h3>PhishWatch</h3>
+<p class="d">An automated ML pipeline with schema and drift validation that benchmarks classifiers on 30 URL, SSL and domain features and promotes the best one. Served through FastAPI with retraining and CSV batch prediction, with experiments tracked in MLflow.</p>
 <div class="tech"><span>Scikit-learn</span><span>MongoDB</span><span>FastAPI</span><span>MLflow</span><span>Docker</span></div>
-<div class="links"><a href="http://56.228.25.119" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shivanipathak5143-web/Network-Security" target="_blank" rel="noopener">Source code</a></div>
+<div class="links"><a href="http://56.228.25.119" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/shivanipathak5143-web/Network-Security" target="_blank" rel="noopener">Source code</a></div></div>
+<a class="thumb" href="http://56.228.25.119" target="_blank" rel="noopener" tabindex="-1" aria-label="Open PhishWatch"><img src="images/phishing.svg" alt="Illustration of a URL being classified as phishing or legitimate" loading="lazy" width="1600" height="900"></a>
 </article>
 
 <article class="pj-i rv">
-<span class="n">05</span><h3>AI learning assistant</h3><span class="go-a" aria-hidden="true">↗</span>
+<span class="n">05</span>
+<div class="pi"><h3>AI learning assistant</h3>
 <p class="d">An AI-powered assistant that helps students learn faster by answering questions and explaining topics in plain language.</p>
-<div class="tech"><span>Python</span><span>LLM API</span><span>React</span></div>
-<div class="links"><a href="https://github.com/shivanipathak5143-web" target="_blank" rel="noopener">Source code</a></div>
+<div class="tech"><span>Python</span><span>LLM API</span><span>React</span></div></div>
+<div class="thumb"><img src="images/ai-assistant.svg" alt="Illustration of a chat conversation with an AI assistant" loading="lazy" width="1600" height="900"></div>
 </article>
 
 </div>
@@ -185,53 +194,55 @@
 <div class="m-doc" id="mDoc">
 <article class="paper">
 <h2>Shivani Pathak</h2>
-<p class="pl">Software Developer Intern Candidate | Full-Stack and Backend | B.Tech Computer Science</p>
+<p class="pl">Software Engineer Intern Candidate | Backend and Full-Stack | AWS, Docker, CI/CD</p>
 <p class="pc">Pune, India · shivanipathak5143@gmail.com · +91 7776916093<br>linkedin.com/in/shivani-pathak-a5a009329 · github.com/shivanipathak5143-web</p>
 <h4>Summary</h4>
-<p>Third-year B.Tech Computer Science student (CGPA 9.03/10) with strong foundations in data structures, algorithms and object-oriented design. Built and deployed full-stack and backend systems with Python, FastAPI, React, TypeScript, Node.js and MongoDB, using Docker, AWS and GitHub Actions CI. Seeking a Software Developer Internship to ship production-quality features and grow as an engineer.</p>
+<p>Software engineering student (CGPA 9.03/10) who designs, tests and ships backend-driven systems end to end: REST APIs in FastAPI and Node.js, data modeling, and containerized deployments on AWS through automated CI/CD pipelines. Deployed three projects on AWS, with a focus on clean API design, automated testing and reliable delivery. Looking for an internship on a product engineering team to build scalable, production-grade software.</p>
 <h4>Technical skills</h4>
 <ul>
-<li><b>Languages:</b> Python, Java, JavaScript, TypeScript, C, C++, SQL</li>
-<li><b>Backend:</b> FastAPI, Flask, Node.js, Express.js, REST APIs, JWT Authentication, API Design</li>
-<li><b>Frontend:</b> React.js, TypeScript, HTML, CSS</li>
-<li><b>Databases:</b> MongoDB, MySQL</li>
-<li><b>DevOps and tools:</b> Git, GitHub, GitHub Actions (CI/CD), Docker, AWS (EC2, S3, CloudFront, ECR, Systems Manager), Postman, pytest, Jupyter Notebook</li>
-<li><b>CS fundamentals:</b> Data Structures and Algorithms, OOP, Graph Algorithms, Debugging</li>
-<li><b>AI/ML:</b> Scikit-learn, Pandas, NumPy, OpenCV, YOLOv8, MLflow, LLM API integration (Groq, LLaMA 3)</li>
+<li><b>Languages:</b> Python, TypeScript, JavaScript, Java, C++, SQL</li>
+<li><b>Backend and APIs:</b> FastAPI, Node.js, Express.js, REST API design, JWT authentication, rate limiting, caching</li>
+<li><b>Frontend:</b> React, TypeScript, HTML, CSS</li>
+<li><b>Data:</b> MongoDB, MySQL</li>
+<li><b>Cloud and DevOps:</b> AWS (EC2, S3, CloudFront, ECR, Systems Manager), Docker, GitHub Actions (CI/CD), Git</li>
+<li><b>Engineering practices:</b> Unit testing (pytest), data structures and algorithms, graph algorithms, object-oriented design</li>
+<li><b>Applied ML:</b> Scikit-learn, OpenCV, YOLOv8, MLflow, LLM API integration (Groq)</li>
 </ul>
 <h4>Projects</h4>
-<p><b>CodeFlow: GitHub repository architecture explorer</b><br><span class="pt2">Python, FastAPI, React, TypeScript, NetworkX, Scikit-learn</span></p>
+<p><b>CodeFlow: Code Intelligence Platform</b><br><span class="pt2">Python, FastAPI, React, TypeScript, NetworkX, Docker, AWS</span></p>
 <ul>
-<li>Full-stack tool that converts any public GitHub repository into an interactive architecture map, reading order and file notes; parses Python and JS/TS, builds the import graph with NetworkX and ranks files with PageRank.</li>
-<li>FastAPI backend and React + TypeScript frontend with code search, function flowcharts, call-path tracing and pull-request impact analysis; retries and caching for LLM explanations via Groq.</li>
-<li>pytest tests and a GitHub Actions CI/CD pipeline that builds a Docker image, pushes it to Amazon ECR and deploys to AWS EC2 through OIDC and Systems Manager; TF-IDF + logistic regression file-role classifier evaluated on 2,142 files from 28 repositories (macro-F1 0.39 vs 0.07 baseline).</li>
+<li>Designed and shipped a full-stack tool that turns any public GitHub repository into an interactive architecture map, reading order and per-file notes; static analysis (Python ast, JS/TS parsing) feeds an import graph ranked with PageRank, so diagrams stay deterministic and independent of LLM output.</li>
+<li>Built a FastAPI service (10 REST endpoints, per-IP rate limiting) and a React + TypeScript client delivering code search, function flowcharts, call-path tracing and pull-request impact analysis; added retry and caching layers around LLM explanations (Groq) to cut repeat calls.</li>
+<li>Owned the delivery pipeline: GitHub Actions runs pytest on every push and pull request; on push to main it builds a multi-stage Docker image, publishes to Amazon ECR and deploys to EC2 via Systems Manager using short-lived OIDC credentials (no stored AWS keys, no open SSH port).</li>
+<li>Trained a TF-IDF + logistic regression file-role classifier on weak, path-derived labels; evaluated with leave-repos-out cross-validation (2,142 files, 28 repositories) to prevent repo-level leakage: macro-F1 0.39 vs 0.07 for a majority-class baseline.</li>
 </ul>
-<p><b>SmartMeasure: object dimension estimation from a single photo</b><br><span class="pt2">Python, YOLOv8, Depth Anything V2, OpenCV, FastAPI, React, Docker, AWS</span></p>
+<p><b>SmartMeasure: Object Measurement from a Single Image</b><br><span class="pt2">Python, YOLOv8, Depth Anything V2, OpenCV, FastAPI, React, Docker, AWS</span></p>
 <ul>
-<li>Estimates real-world object dimensions from one image using YOLOv8 segmentation, monocular depth and camera-geometry back-projection, fused with class-specific size priors.</li>
-<li>Marker-based precision mode (ArUco, homography) alongside the marker-free estimator, exposed through FastAPI and React.</li>
-<li>Containerized with Docker and deployed on AWS; precision mode ±1-3 cm, marker-free mode typically 10-30% error.</li>
+<li>Built an end-to-end measurement service that estimates real-world object dimensions from one image, fusing YOLOv8 segmentation, Depth Anything V2 monocular depth and camera-geometry back-projection with class-specific size priors via inverse-variance weighting.</li>
+<li>Implemented three measurement modes (marker-free, ArUco/homography precision, manual region) behind a FastAPI REST API consumed by a React frontend; results return confidence ranges rather than point estimates.</li>
+<li>Containerized with Docker and deployed on AWS (EC2, S3, CloudFront); benchmarked against a self-collected, tape-measured dataset: precision mode within 1-3 cm, marker-free mode typically 10-30% error.</li>
 </ul>
-<p><b>Phishing website detection: ML service</b><br><span class="pt2">Python, Scikit-learn, MongoDB, FastAPI, React, Docker, AWS, MLflow</span></p>
+<p><b>PhishWatch: Phishing Detection Service</b><br><span class="pt2">Python, Scikit-learn, FastAPI, React, MongoDB, Docker, AWS, MLflow</span></p>
 <ul>
-<li>Automated ML pipeline (ingestion, schema and drift validation, transformation, training, evaluation) comparing multiple classifiers on 30 URL, SSL and domain-age features.</li>
-<li>FastAPI service for retraining and real-time prediction from CSV uploads, backed by MongoDB.</li>
-<li>Dockerized, deployed to AWS, with MLflow tracking experiments, parameters and model versions.</li>
+<li>Engineered an automated ML pipeline (ingestion, schema and drift validation, transformation, training, evaluation) that benchmarks multiple classifiers on 30 URL, SSL and domain features and promotes the best performer.</li>
+<li>Exposed retraining and CSV batch prediction through a FastAPI service with MongoDB for feature storage and a React frontend.</li>
+<li>Containerized with Docker and deployed on AWS; tracked experiments, parameters and model versions in MLflow for reproducibility.</li>
 </ul>
 <h4>Additional projects</h4>
 <ul>
-<li><b>LeetTrack</b> (MongoDB, Express, React, Node.js, Groq API): DSA practice tracker with JWT authentication, dashboards, streak and heatmap analytics, and an AI mentor chat.</li>
-<li><b>ResumeIQ</b> (MERN, Groq API, LLaMA 3): AI career assistant that scores resumes against job descriptions and rewrites bullet points.</li>
-<li><b>Hotel Management System</b> (Java, MySQL, JDBC): booking, billing and inventory system built with OOP principles.</li>
+<li><b>LeetTrack</b> (React, Node.js, Express, MongoDB): full-stack DSA tracker with JWT authentication, analytics dashboards, streak heatmap and an LLM-backed mentor chat (Groq).</li>
+<li><b>ResumeIQ</b> (MERN, Groq, LLaMA 3): scores resumes against job descriptions, flags keyword gaps and rewrites bullet points.</li>
+<li><b>Hotel Management System</b> (Java, MySQL, JDBC): modular booking, billing and inventory system built with OOP principles.</li>
 </ul>
 <h4>Education</h4>
-<p><b>B.Tech, Computer Science</b>, AISSMS Institute of Information Technology, Pune · 2024 - 2028 (expected) · CGPA 9.03 / 10<br>Coursework: Data Structures and Algorithms, OOP, Database Management Systems, Operating Systems, Computer Networks</p>
+<p><b>B.Tech, Computer Science</b>, AISSMS Institute of Information Technology, Pune · 2024 - 2028 (expected) · CGPA 9.03 / 10<br>Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks</p>
 <h4>Certifications</h4>
 <p>Artificial Intelligence Fundamentals (IBM SkillsBuild) · Java Full Stack Development</p>
 </article>
 </div>
 </div>
-<script src="resumedata.js?v=4"></script>
-<script src="script.js?v=4"></script>
+
+<script src="resumedata.js?v=7"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
