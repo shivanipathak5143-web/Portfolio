@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Shivani Pathak**, a third-year B.Tech Computer Science student in Pune focused on AI/ML and backend development. It is a single-page site built with plain HTML, CSS and JavaScript, with no frameworks and no build step.
 
-**Live site:** [View the portfolio](https://6b05646cf3d9a5035d1d65c3--portfolio-cnsx.netlify.app)
+**Live site:** [View the portfolio](https://6b14eb9f3e55e63ee63d59c4--portfolio-cnsx.netlify.app)
 
 ## What's on the site
 
