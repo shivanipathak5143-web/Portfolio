@@ -64,7 +64,6 @@ The contact form only sends messages when the page is served over `localhost` or
    ```js
    var WEB3_KEY = 'your-access-key';
    ```
-
 ## Deploy
 
 **Netlify:** go to [app.netlify.com/drop](https://app.netlify.com/drop) and drag the whole project folder in, or connect this repository so every push redeploys.
